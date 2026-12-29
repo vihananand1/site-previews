@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>GPM Painting &amp; Renovations, LLC | Centreville, VA</title>
+<meta name="description" content="Interior and exterior painting, popcorn texture removal, bathroom remodeling and home improvements. Based in Centreville, VA. Call (240) 606-6518 for an estimate.">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@700;800&amp;family=Sofia+Sans:wght@400;600;700&amp;display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "GPM Painting & Renovations, LLC",
+  "telephone": "(240) 606-6518",
+  "email": "gpmpainting@hotmail.com",
+  "address": { "@type": "PostalAddress", "addressLocality": "Centreville", "addressRegion": "VA" },
+  "areaServed": "DMV Metropolitan Area and surrounding areas",
+  "sameAs": ["https://www.facebook.com/gpmpainting/"]
+}
+</script>
+<style>
+/* Wall and floor colors are sampled from the business's own job photos. */
+:root{
+  --charcoal:#26221f;  /* bathroom wall */
+  --grey:#c4c5c9;      /* hallway and room walls */
+  --taupe:#6c5f51;     /* dining room wall */
+  --floor:#bd9166;     /* wood floor */
+  --trim:#fbfbf9;      /* doors and trim */
+  --brass:#d9ad55;     /* shower hardware */
+  --gut:clamp(1.25rem,5vw,5rem);
+  --display:"Sofia Sans Condensed","Arial Narrow",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--floor);color:var(--charcoal);font:400 1.125rem/1.55 "Sofia Sans",Arial,sans-serif}
+h1,h2,h3,p,ul,figure,blockquote{margin:0;padding:0}
+ul{list-style:none}
+img{display:block;width:100%;height:auto}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+
+.preview{display:flex;justify-content:center;align-items:center;gap:1rem;padding:.35rem var(--gut);background:var(--trim);font-size:.875rem;line-height:1.35}
+.preview[hidden]{display:none}
+.preview button{font:inherit;color:inherit;background:none;border:0;padding:.35rem;text-decoration:underline;text-underline-offset:.2em;cursor:pointer}
+
+/* A wall ends in a white baseboard; cased openings stand on it. */
+.wall{border-bottom:22px solid var(--trim);box-shadow:inset 0 -2px 0 rgba(0,0,0,.28)}
+.inner{max-width:1360px;margin:0 auto;padding:0 var(--gut)}
+.casing{border:solid var(--trim);border-width:16px 16px 0;outline:1px solid rgba(0,0,0,.22);position:relative}
+.casing::after{content:"";position:absolute;inset:-9px -9px 0;border:solid rgba(0,0,0,.16);border-width:1px 1px 0;pointer-events:none}
+.casing img{height:100%;object-fit:cover}
+
+h1,h2{font-family:var(--display);font-weight:800;letter-spacing:-.015em;text-wrap:balance}
+h2{font-size:clamp(2.25rem,4.2vw,3.5rem);line-height:1}
+
+.hero{background:var(--charcoal);color:var(--trim)}
+.hero .inner{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(2rem,5vw,5rem);padding-top:clamp(2.5rem,5vw,4.5rem)}
+.hero .text{align-self:center;padding-bottom:clamp(2.5rem,5vw,4.5rem)}
+h1{font-size:clamp(3.5rem,8vw,7.25rem);line-height:.88}
+.lead{margin-top:1.75rem;max-width:32em;font-size:1.3125rem;line-height:1.45}
+.hero .casing{height:clamp(420px,46vw,660px)}
+.hero .casing img{object-position:100% 50%}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:2rem}
+.btn{display:inline-block;padding:.8rem 1.4rem;font-weight:700;text-decoration:none;border:2px solid var(--brass);border-radius:3px}
+.btn.main{background:var(--brass);color:var(--charcoal)}
+.btn:hover{border-color:var(--trim)}
+.btn.main:hover{background:var(--trim)}
+.btn:focus-visible{outline-color:var(--trim)}
+
+.services{background:var(--grey)}
+.services .inner{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.55fr);gap:clamp(2rem,5vw,5rem);padding-top:clamp(3rem,6vw,5.5rem)}
+.services .text{padding-bottom:clamp(2.5rem,5vw,4.5rem)}
+.services li{font-size:1.375rem;line-height:1.4;font-weight:600}
+.services ul{margin-top:1rem}
+.services h2+ul+p{margin-top:1rem}
+.group+.group{margin-top:3rem}
+.reno{display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:1.25rem;align-items:start}
+.reno figure{border:8px solid var(--trim);outline:1px solid rgba(0,0,0,.22)}
+.doors{display:grid;grid-template-columns:1fr 1.3fr;gap:clamp(1rem,2.5vw,2.25rem);align-items:end;align-self:end}
+.doors .casing{aspect-ratio:3/5}
+.doors .casing+.casing{aspect-ratio:1024/1080}
+
+.dining{background:var(--taupe);color:var(--trim)}
+.dining .inner{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(2rem,5vw,5rem);align-items:center;padding-top:clamp(3rem,6vw,5rem);padding-bottom:clamp(3rem,6vw,5rem)}
+.dining figure img{border:12px solid var(--trim)}
+figcaption{margin-top:.75rem}
+blockquote{font-family:var(--display);font-weight:700;font-size:clamp(1.75rem,2.9vw,2.6rem);line-height:1.12;text-wrap:pretty}
+.by{margin-top:1.25rem}
+
+.contact .inner{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(2rem,5vw,5rem);padding-top:clamp(3rem,6vw,5rem);padding-bottom:3rem}
+.phone{display:inline-block;margin-top:1rem;font:800 clamp(3.25rem,7.6vw,6.5rem)/1 var(--display);letter-spacing:-.015em;text-decoration:none;white-space:nowrap}
+.phone:hover{text-decoration:underline;text-decoration-thickness:4px}
+.mail{margin-top:.75rem;font-size:1.3125rem;font-weight:600;overflow-wrap:anywhere}
+.facts p+p{margin-top:1rem}
+
+@media (max-width:1180px){
+  .services .inner{grid-template-columns:minmax(0,1fr)}
+  .services .text{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:2.5rem;padding-bottom:0}
+  .group+.group{margin-top:0}
+}
+@media (max-width:820px){
+  .services .text{grid-template-columns:minmax(0,1fr)}
+  .hero .inner,.services .inner,.dining .inner,.contact .inner{grid-template-columns:minmax(0,1fr)}
+  .hero .text{padding-bottom:0}
+  .hero .casing{height:auto;aspect-ratio:985/1030}
+  .services .text{padding-bottom:0}
+  .casing{border-width:11px 11px 0}
+  .casing::after{inset:-6px -6px 0}
+  .wall{border-bottom-width:16px}
+  .reno{grid-template-columns:minmax(0,1fr) 104px;gap:1rem}
+  .services li{font-size:1.25rem}
+  .dining figure img{border-width:8px}
+  .btn{flex:1 1 auto;text-align:center}
+}
+</style>
+</head>
+<body>
+<div class="preview" data-preview-banner>
+  <span>Preview prepared for GPM Painting &amp; Renovations, LLC. Not public or indexed.</span>
+  <button type="button">Dismiss</button>
+</div>
+
+<main>
+  <section class="hero wall">
+    <div class="inner">
+      <div class="text">
+        <h1>GPM Painting &amp; Renovations</h1>
+        <p class="lead">Painting, bathroom remodeling and home improvements for residential and commercial properties. Based in Centreville,&nbsp;VA.</p>
+        <div class="actions">
+          <a class="btn main" href="tel:+12406066518">Call (240) 606-6518</a>
+          <a class="btn" href="mailto:gpmpainting@hotmail.com">Email GPM</a>
+        </div>
+      </div>
+      <figure class="casing"><img src="img/bathroom.jpg" width="985" height="1030" alt="Remodeled bathroom with a white tiled tub surround and a sliding glass door on brass hardware"></figure>
+    </div>
+  </section>
+
+  <section class="services wall">
+    <div class="inner">
+      <div class="text">
+        <div class="group">
+          <h2>Painting</h2>
+          <ul>
+            <li>Interior painting</li>
+            <li>Exterior painting</li>
+            <li>Popcorn texture removal</li>
+          </ul>
+          <p>Pictured: a hallway and a room with light grey walls and white doors.</p>
+        </div>
+        <div class="group reno">
+          <div>
+            <h2>Renovations</h2>
+            <ul>
+              <li>Bathroom remodeling</li>
+              <li>Home improvements</li>
+            </ul>
+            <p>Pictured: the floor tile in the bathroom shown above.</p>
+          </div>
+          <figure><img src="img/bathroom-floor.jpg" width="262" height="350" loading="lazy" alt="Patterned floor tile in the remodeled bathroom"></figure>
+        </div>
+      </div>
+      <div class="doors">
+        <figure class="casing"><img src="img/hallway.jpg" width="1024" height="1365" loading="lazy" alt="Hallway with light grey painted walls, white doors and trim, and a wood floor"></figure>
+        <figure class="casing"><img src="img/room.jpg" width="1024" height="1080" loading="lazy" alt="Empty room with light grey painted walls, white closet doors and a wood floor"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="dining wall">
+    <div class="inner">
+      <figure>
+        <img src="img/dining-room.jpg" width="1024" height="768" loading="lazy" alt="Dining room with dark taupe walls and a white chair rail">
+        <figcaption>Dining room with dark taupe walls. Customer photo from GPM’s Thumbtack page.</figcaption>
+      </figure>
+      <div>
+        <blockquote cite="https://www.thumbtack.com/va/centreville/interior-painting/gpm-paintintg-renovations-llc/service/533844946777112582"><p>“They fid a great job in only one day and leave the house very clean. Highly recommend.”</p></blockquote>
+        <p class="by">Nina G., <a href="https://www.thumbtack.com/va/centreville/interior-painting/gpm-paintintg-renovations-llc/service/533844946777112582">Thumbtack review</a>, December 12, 2024</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="contact">
+  <div class="inner">
+    <div>
+      <h2>Call or email for an estimate</h2>
+      <a class="phone" href="tel:+12406066518">(240) 606-6518</a>
+      <p class="mail"><a href="mailto:gpmpainting@hotmail.com">gpmpainting@hotmail.com</a></p>
+    </div>
+    <div class="facts">
+      <p>GPM Painting &amp; Renovations, LLC<br>Centreville, VA</p>
+      <p>Serving the DMV Metropolitan Area and surrounding areas.</p>
+      <p>Military and senior discounts offered.</p>
+      <p><a href="https://www.facebook.com/gpmpainting/">GPM on Facebook</a></p>
+    </div>
+  </div>
+</footer>
+<script>
+document.querySelector('[data-preview-banner] button').addEventListener('click',function(){this.parentNode.hidden=true});
+</script>
+</body>
+</html>

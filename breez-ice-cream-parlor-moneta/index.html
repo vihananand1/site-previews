@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Breez Ice Cream Parlor | Moneta, VA</title>
+<meta name="description" content="Homestead Creamery hand-dipped ice cream, milkshakes and malts, sundaes, smoothies and hot dogs at 14807 Moneta Rd, Suite E, Moneta, VA. Call (540) 297-3629.">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&amp;family=Figtree:wght@400;600&amp;display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": ["LocalBusiness", "IceCreamShop"],
+  "name": "Breez Ice Cream Parlor",
+  "telephone": "(540) 297-3629",
+  "email": "samshamaa@yahoo.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "14807 Moneta Rd, Suite E",
+    "addressLocality": "Moneta",
+    "addressRegion": "VA",
+    "postalCode": "24121"
+  },
+  "sameAs": ["https://www.facebook.com/p/Breez-ice-cream-parlor-100091892683424/"]
+}
+</script>
+<style>
+/* Colors taken from the shop: orchid wall, blue counter, marigold menu boards with red lettering, navy floor */
+:root {
+  --wall: #cb95d8;
+  --wall-pale: #f5e9f8;
+  --counter: #0c6797;
+  --glass: #bfe6e4;
+  --board: #f7c244;
+  --cherry: #b0121c;
+  --floor: #1b2050;
+  --display: "Bagel Fat One", "Arial Rounded MT Bold", "Trebuchet MS", sans-serif;
+  --edge: clamp(1.25rem, 5vw, 5rem);
+}
+*, *::before, *::after { box-sizing: border-box; }
+body, h1, h2, p, ul, dl, dd, figure, blockquote { margin: 0; }
+ul { padding: 0; list-style: none; }
+body { font: 400 1.125rem/1.55 Figtree, system-ui, sans-serif; color: var(--floor); background: var(--floor); }
+img { display: block; width: 100%; height: auto; }
+a { color: inherit; text-underline-offset: .2em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 3px; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+h1, h2 { font-family: var(--display); font-weight: 400; line-height: 1; }
+h2 { font-size: clamp(1.75rem, 3vw, 2.5rem); }
+.inner { max-width: 1360px; margin-inline: auto; padding-inline: var(--edge); }
+
+.preview { display: flex; align-items: center; justify-content: center; gap: 1rem; padding: .3rem 1rem; background: var(--floor); color: #fff; font-size: .875rem; }
+.preview[hidden] { display: none; }
+.preview button { font: inherit; color: inherit; background: none; border: 0; padding: .35rem .5rem; text-decoration: underline; text-underline-offset: .2em; cursor: pointer; }
+
+/* Wall: photos stand on the counter below */
+.wall { background: var(--wall); }
+.wall .inner { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: clamp(2rem, 4vw, 4rem); padding-top: clamp(2rem, 4vw, 3.5rem); }
+.intro { align-self: center; padding-bottom: 3rem; }
+h1 span { display: block; }
+.name { font-size: clamp(6.25rem, 13.8vw, 12.6rem); line-height: .82; margin-left: -.04em; letter-spacing: -.02em; }
+.kind { font-size: clamp(2rem, 3.95vw, 3.6rem); margin-top: .35em; }
+.intro p { font-size: 1.25rem; line-height: 1.45; max-width: 27em; margin-top: 1.5rem; }
+.actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.75rem; }
+.btn { display: inline-block; padding: .85rem 1.4rem; font-weight: 600; text-decoration: none; border: 2px solid var(--floor); }
+.btn.main { background: var(--floor); color: #fff; }
+.btn.main:hover { background: var(--cherry); border-color: var(--cherry); }
+.btn.alt:hover { background: var(--floor); color: #fff; }
+.btn:focus-visible { outline-color: var(--floor); }
+.lineup { display: flex; align-items: flex-end; justify-content: space-between; }
+.lineup img:first-child { width: 59%; }
+.lineup img:last-child { width: 37%; }
+
+.counter { background: var(--counter); color: #fff; border-top: 14px solid var(--glass); }
+.counter .inner { display: flex; flex-wrap: wrap; align-items: baseline; gap: 1rem clamp(2rem, 5vw, 5rem); padding-block: 2rem 2.25rem; }
+.hours { display: flex; flex-wrap: wrap; gap: .75rem clamp(2rem, 4vw, 4rem); font-size: 1.25rem; }
+.hours dd { font-weight: 600; }
+.today dt::after { content: " (today)"; }
+
+/* Menu board */
+.board { background: var(--board); color: var(--cherry); }
+.board .inner { display: grid; grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr); gap: clamp(2rem, 6vw, 6rem); align-items: center; padding-block: clamp(3rem, 6vw, 5.5rem); }
+.board h2 { color: var(--floor); }
+.board li { font: 400 clamp(1.5rem, 4.4vw, 4rem)/1.05 var(--display); margin-top: .32em; }
+.board li small { display: block; font: 600 1.125rem/1.5 Figtree, system-ui, sans-serif; color: var(--floor); margin-top: .35rem; }
+.board p { margin-top: 2.25rem; color: var(--floor); }
+
+/* Inside */
+.inside { background: var(--wall-pale); }
+.inside .inner { display: grid; grid-template-columns: 398px minmax(0, 1fr); gap: clamp(2rem, 6vw, 6rem); align-items: center; padding-block: clamp(3rem, 6vw, 5.5rem); }
+.inside figure img { max-width: 398px; }
+blockquote p { font: 400 clamp(1.6rem, 3vw, 2.6rem)/1.2 var(--display); max-width: 21em; }
+.by { margin-top: 1rem; }
+
+.visit { background: var(--floor); color: #fff; }
+.visit .inner { padding-block: clamp(3rem, 6vw, 5rem); }
+.cols { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 2rem clamp(2rem, 5vw, 5rem); margin-top: 2rem; }
+.cols p + p { margin-top: .75rem; }
+.cols dd + dt { margin-top: .75rem; }
+.cols dd { font-weight: 600; }
+
+@media (max-width: 860px) {
+  .wall .inner, .board .inner, .inside .inner, .cols { grid-template-columns: minmax(0, 1fr); }
+  .intro { padding-bottom: 0; }
+  .name { font-size: clamp(6.25rem, 33vw, 14rem); }
+  .kind { font-size: clamp(2rem, 10.2vw, 4.4rem); }
+  .board img { max-width: 420px; }
+  .board li { font-size: clamp(1.5rem, 8.2vw, 4rem); }
+  .actions { gap: .6rem; }
+  .btn { padding: .85rem 1rem; font-size: 1rem; }
+}
+</style>
+</head>
+<body>
+<aside class="preview" data-preview-banner aria-label="Preview notice">
+  <span>Preview prepared for Breez Ice Cream Parlor. Not public or indexed.</span>
+  <button type="button">Dismiss</button>
+</aside>
+
+<main>
+  <div class="wall">
+    <div class="inner">
+      <div class="intro">
+        <h1><span class="name">Breez</span> <span class="kind">Ice Cream Parlor</span></h1>
+        <p>We proudly serve Homestead Creamery hand-dipped ice cream. Find us next to Food Lion in Moneta, near Smith Mountain Lake.</p>
+        <div class="actions">
+          <a class="btn main" href="tel:+15402973629">Call (540) 297-3629</a>
+          <a class="btn alt" href="https://www.google.com/maps/search/?api=1&amp;query=Breez%20Ice%20Cream%20Parlor%2C%2014807%20Moneta%20Rd%2C%20Suite%20E%2C%20Moneta%2C%20VA%2024121">Get directions</a>
+        </div>
+      </div>
+      <div class="lineup">
+        <img src="img/01.jpg" width="1056" height="1300" alt="Layered strawberry sundae with whipped cream and a cherry, held up in front of the serving case">
+        <img src="img/02.jpg" width="731" height="1300" alt="Hand-dipped ice cream in a waffle cone, held up inside the shop">
+      </div>
+    </div>
+  </div>
+
+  <section class="counter" aria-labelledby="hours-h">
+    <div class="inner">
+      <h2 id="hours-h">Winter hours</h2>
+      <dl class="hours">
+        <div data-days="1 2 3"><dt>Monday-Wednesday</dt><dd>Closed</dd></div>
+        <div data-days="4 5 6 0"><dt>Thursday-Sunday</dt><dd>1 PM-8 PM</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="board" aria-labelledby="menu-h">
+    <div class="inner">
+      <div>
+        <h2 id="menu-h">What we serve</h2>
+        <ul>
+          <li>Hand-dipped ice cream <small>From Homestead Creamery</small></li>
+          <li>Milkshakes and malts</li>
+          <li>Sundaes</li>
+          <li>Smoothies</li>
+          <li>Hot dogs</li>
+        </ul>
+        <p>For flavors and prices, call <a href="tel:+15402973629">(540) 297-3629</a>.</p>
+      </div>
+      <img src="img/03.jpg" width="998" height="1300" loading="lazy" alt="Caramel milkshake with whipped cream on a wooden table inside the shop">
+    </div>
+  </section>
+
+  <section class="inside" aria-label="Inside the shop">
+    <div class="inner">
+      <figure>
+        <img src="img/06.jpg" width="398" height="298" loading="lazy" alt="Inside the shop: seating, purple walls and the blue serving counter">
+      </figure>
+      <div>
+        <blockquote cite="https://www.facebook.com/people/Breez-ice-cream-parlor/100091892683424/?sk=reviews">
+          <p>“we love it here. we treat ourselves every other week. so nice to have a local shop”</p>
+        </blockquote>
+        <p class="by">Amanda June Breeding, <a href="https://www.facebook.com/people/Breez-ice-cream-parlor/100091892683424/?sk=reviews">Facebook review</a>, November 13, 2026</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="visit">
+  <div class="inner">
+    <h2>Dine in or pick up in store</h2>
+    <div class="cols">
+      <div>
+        <p>14807 Moneta Rd, Suite E, Moneta, VA 24121</p>
+        <p>Next to Food Lion</p>
+        <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Breez%20Ice%20Cream%20Parlor%2C%2014807%20Moneta%20Rd%2C%20Suite%20E%2C%20Moneta%2C%20VA%2024121">Get directions</a></p>
+      </div>
+      <dl>
+        <dt>Winter hours, Monday-Wednesday</dt><dd>Closed</dd>
+        <dt>Winter hours, Thursday-Sunday</dt><dd>1 PM-8 PM</dd>
+      </dl>
+      <div>
+        <p><a href="tel:+15402973629">(540) 297-3629</a></p>
+        <p><a href="mailto:samshamaa@yahoo.com">samshamaa@yahoo.com</a></p>
+        <p><a href="https://www.facebook.com/p/Breez-ice-cream-parlor-100091892683424/">Breez on Facebook</a></p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+document.querySelector('[data-preview-banner] button')?.addEventListener('click', function () {
+  this.closest('[data-preview-banner]').hidden = true;
+});
+// Mark which row of the posted winter hours applies today, in the shop's time zone
+(function () {
+  var name = new Intl.DateTimeFormat('en-US', { weekday: 'short', timeZone: 'America/New_York' }).format(new Date());
+  var day = String(['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].indexOf(name));
+  document.querySelectorAll('[data-days]').forEach(function (row) {
+    if (row.dataset.days.split(' ').includes(day)) row.classList.add('today');
+  });
+})();
+</script>
+</body>
+</html>
