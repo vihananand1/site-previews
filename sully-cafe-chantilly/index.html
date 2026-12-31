@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Sully Cafe, Chantilly, VA: weekday breakfast and lunch deli</title>
+<meta name="description" content="Sully Cafe is a deli at 14240 Sullyfield Cir # B, Chantilly, VA 20151, serving breakfast and lunch Monday to Friday. Call (703) 968-0010.">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Signika:wght@400;600;700&amp;display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Sully Cafe",
+  "telephone": "(703) 968-0010",
+  "email": "sullycafe.va@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "14240 Sullyfield Cir # B",
+    "addressLocality": "Chantilly",
+    "addressRegion": "VA",
+    "postalCode": "20151"
+  },
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+    "opens": "06:00",
+    "closes": "15:00"
+  },
+  "sameAs": ["https://www.facebook.com/SullyCafe/"]
+}
+</script>
+<style>
+:root {
+  --wall: #f6df86;     /* dining room walls */
+  --counter: #00623d;  /* beadboard under the order counter */
+  --groove: #004a2d;   /* its grooves, and the stripe round the room */
+  --booth: #7f2f39;    /* booth vinyl */
+  --ink: #17261f;
+  --edge: clamp(1.125rem, 4vw, 4rem);
+  --gap: clamp(.4rem, 1vw, 1rem);
+  --beadboard: repeating-linear-gradient(90deg, var(--counter) 0 21px, var(--groove) 21px 24px);
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: #fff; color: var(--ink); font: 400 1.1875rem/1.5 Signika, "Trebuchet MS", "Segoe UI", sans-serif; }
+h1, h2, h3, p, ul, dl, dd, figure, blockquote { margin: 0; padding: 0; }
+ul { list-style: none; }
+img { display: block; width: 100%; height: auto; }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: .2em; }
+a:hover { text-decoration-thickness: 3px; }
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+h2 { font-weight: 700; font-size: clamp(2.1rem, 4.2vw, 3.75rem); line-height: 1.05; letter-spacing: -.02em; color: var(--counter); text-wrap: balance; }
+
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.preview { display: flex; align-items: center; justify-content: center; gap: .75rem; padding: .25rem 1rem; background: var(--ink); color: #fff; font-size: .9375rem; line-height: 1.3; }
+.preview[hidden] { display: none; }
+.preview button { font: inherit; color: inherit; background: none; border: 0; padding: .35rem .5rem; text-decoration: underline; text-underline-offset: .2em; cursor: pointer; }
+.preview :focus-visible, .visit :focus-visible { outline-color: var(--wall); }
+
+/* The double stripe that runs round the dining room */
+.stripe { height: 21px; border-block: 7px solid var(--groove); }
+
+/* Opening: the page is seven columns wide, one for each day */
+.open { background: var(--wall); padding: clamp(1.25rem, 2vw, 1.75rem) 0 0; }
+.week { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); column-gap: var(--gap); padding-inline: var(--edge); }
+h1 { grid-column: 1 / 6; align-self: end; font-weight: 700; font-size: 14.2vw; line-height: .84; letter-spacing: -.045em; color: var(--counter); margin-left: -.04em; padding-bottom: .16em; white-space: nowrap; }
+.intro { grid-column: 6 / 8; align-self: end; padding-bottom: 1.5rem; }
+.acts { display: flex; flex-direction: column; align-items: flex-start; gap: .5rem; margin-top: 1rem; }
+.call { background: var(--counter); color: #fff; font-weight: 600; padding: .7rem 1.1rem; text-decoration: none; white-space: nowrap; }
+.call:hover { background: var(--groove); }
+.acts a:not(.call) { font-weight: 600; padding: .3rem 0; }
+.front { grid-column: 1 / 6; }
+.front img { height: 100%; object-fit: cover; object-position: 55% 100%; }
+.shut { background: var(--beadboard); color: #fff; display: flex; align-items: flex-end; justify-content: center; padding-block: 1.25rem; }
+.shut span { writing-mode: vertical-rl; transform: rotate(180deg); font-weight: 600; font-size: clamp(1.35rem, 3.6vw, 3.4rem); line-height: 1; background: var(--counter); padding: .3em .1em; }
+.days { background: #fff; padding-block: 1rem 1.5rem; }
+.days ul { grid-column: 1 / 8; display: grid; grid-template-columns: subgrid; font-weight: 600; font-size: clamp(1.1rem, 2vw, 1.75rem); }
+.days li:nth-child(n+6) { color: #55635c; text-align: center; }
+.time { grid-column: 1 / 6; font-weight: 700; font-size: clamp(1.75rem, 4.4vw, 4rem); line-height: 1.1; letter-spacing: -.02em; border-top: 7px solid var(--counter); padding-top: .15em; margin-top: .4rem; white-space: nowrap; }
+.confirm { grid-column: 6 / 8; align-self: end; line-height: 1.35; }
+
+/* Food */
+.food { padding: clamp(2.5rem, 5vw, 4.5rem) 0 clamp(3rem, 6vw, 5.5rem); }
+.food h2 { grid-column: 1 / 5; }
+.food-note { grid-column: 5 / 8; align-self: end; }
+.food figure { display: flex; flex-direction: column; margin-top: clamp(1.5rem, 2.5vw, 2.25rem); }
+.food img { flex: 1; object-fit: cover; }
+.food figcaption { padding-top: .6rem; line-height: 1.35; }
+.food figcaption b { font-weight: 600; font-size: 1.35em; display: block; }
+.f-bibim { grid-column: 1 / 5; }
+.f-bibim img, .f-katsu img { height: clamp(26rem, 46vw, 42rem); flex: none; }
+.f-katsu { grid-column: 5 / 8; }
+.f-pancake { grid-column: 1 / 3; }
+.f-burger { grid-column: 3 / 6; }
+.f-sub { grid-column: 6 / 8; }
+.f-pancake img, .f-burger img, .f-sub img { height: clamp(14rem, 25vw, 24rem); flex: none; }
+
+/* Reviews */
+.said { background: var(--wall); }
+.said .week { padding-block: clamp(2.5rem, 5vw, 4.5rem) clamp(3rem, 6vw, 5rem); }
+.room { grid-column: 1 / 4; }
+.lead { grid-column: 4 / 8; align-self: center; padding-left: clamp(0rem, 3vw, 3rem); }
+.lead p { font-weight: 600; font-size: clamp(1.7rem, 3.1vw, 2.9rem); line-height: 1.16; letter-spacing: -.012em; color: var(--booth); text-wrap: pretty; }
+.who { margin-top: .7rem; font-size: 1.0625rem; line-height: 1.4; }
+.who b { font-weight: 600; }
+.more { grid-column: 1 / 8; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.25rem clamp(2rem, 6vw, 6rem); margin-top: clamp(2.5rem, 5vw, 4rem); }
+.more blockquote p { max-width: 36em; }
+.score { grid-column: 1 / 8; margin-top: 2.5rem; font-weight: 600; }
+
+/* Visit */
+.visit { background: var(--counter); color: #fff; }
+.visit .week { padding-block: clamp(2.5rem, 5vw, 4.5rem); }
+.visit h2 { color: var(--wall); }
+.where { grid-column: 1 / 5; padding-right: clamp(0rem, 3vw, 3rem); }
+.addr { font-size: clamp(1.35rem, 2.2vw, 2rem); line-height: 1.3; font-weight: 600; margin-top: 1.1rem; }
+.where .call { display: inline-block; background: var(--wall); color: var(--ink); }
+.where .call:hover { background: #fff; }
+.visit .acts { flex-direction: row; flex-wrap: wrap; align-items: center; gap: .75rem 1.5rem; margin-top: 1.5rem; }
+.facts { display: grid; grid-template-columns: 8rem minmax(0, 1fr); gap: .8rem 1rem; margin-top: 2rem; }
+.facts dt { font-weight: 600; color: var(--wall); }
+.till { grid-column: 5 / 8; align-self: start; }
+.credit { padding: 1.1rem var(--edge); font-size: 1rem; }
+
+@media (max-width: 1100px) and (min-width: 761px) {
+  .intro { font-size: 1.0625rem; }
+  .call { padding-inline: .8rem; }
+}
+@media (max-width: 760px) {
+  body { font-size: 1.125rem; }
+  h1 { grid-column: 1 / 8; font-size: 20.5vw; }
+  .intro { grid-column: 1 / 8; padding-bottom: 1.5rem; }
+  .open .acts { flex-direction: row; flex-wrap: wrap; align-items: center; gap: .5rem 1.25rem; }
+  .front { height: 16.5rem; }
+  .front img { object-position: 60% 100%; }
+  .confirm { grid-column: 1 / 8; margin-top: .5rem; }
+  .food h2, .food-note, .f-bibim, .f-katsu, .f-burger, .room, .lead, .where, .till { grid-column: 1 / 8; }
+  .food-note { margin-top: .75rem; }
+  .f-bibim img, .f-katsu img { height: auto; aspect-ratio: 1; }
+  .f-burger { order: 1; }
+  .f-burger img { height: auto; }
+  .f-pancake { order: 2; grid-column: 1 / 5; }
+  .f-sub { order: 2; grid-column: 5 / 8; }
+  .f-pancake img, .f-sub img { height: 12rem; }
+  .lead { padding: 1.75rem 0 0; }
+  .more { grid-template-columns: minmax(0, 1fr); }
+  .till { margin-top: 2.25rem; }
+  .facts { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .facts dd { margin-bottom: .9rem; }
+}
+</style>
+</head>
+<body>
+<aside class="preview" data-preview-banner aria-label="Preview notice">
+  <span>Preview prepared for Sully Cafe. Not public or indexed.</span>
+  <button type="button">Dismiss</button>
+</aside>
+
+<main>
+  <section class="open" aria-label="Sully Cafe and its hours">
+    <div class="week">
+      <h1>Sully Cafe</h1>
+      <div class="intro">
+        <p>A deli on Sullyfield Circle in Chantilly, serving breakfast and lunch on weekdays.</p>
+        <div class="acts">
+          <a class="call" href="tel:+17039680010">Call (703) 968-0010</a>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=Sully%20Cafe%2C%2014240%20Sullyfield%20Cir%20%23%20B%2C%20Chantilly%2C%20VA%2020151">Get directions</a>
+        </div>
+      </div>
+      <div class="front"><img src="img/01.jpg" width="1310" height="597" alt="The red brick building numbered 14240, with white Sully Cafe letters on a gray band above the cafe's windows and a yellow sign showing (703) 968-0010."></div>
+      <div class="shut" aria-hidden="true"><span>Closed</span></div>
+      <div class="shut" aria-hidden="true"><span>Closed</span></div>
+    </div>
+    <div class="days">
+      <div class="week">
+        <ul aria-hidden="true"><li>Mon</li><li>Tue</li><li>Wed</li><li>Thu</li><li>Fri</li><li>Sat</li><li>Sun</li></ul>
+        <p class="time"><span class="sr">Monday to Friday </span>6:00 AM-3:00 PM<span class="sr">. Saturday and Sunday closed.</span></p>
+        <p class="confirm">Please call to confirm hours before you come.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="food">
+    <div class="week">
+      <h2>Pancakes, subs, burgers, bibimbap</h2>
+      <p class="food-note">Some of what has come over the counter. This is not the full menu, so call to ask what is on today.</p>
+      <figure class="f-bibim">
+        <img src="img/02.jpg" width="1152" height="1300" loading="lazy" alt="Bibimbap in a black bowl, seen from above: a sunny-side-up egg over rice with lettuce, purple cabbage, bean sprouts, dark leafy greens, mushrooms, green squash, carrot and ground meat.">
+        <figcaption><b>Bibimbap</b> Rice, vegetables and ground meat under a sunny-side-up egg, with a dark red sauce.</figcaption>
+      </figure>
+      <figure class="f-katsu">
+        <img src="img/03.jpg" width="1152" height="1440" loading="lazy" alt="Ton-Katsu on a black plate: a golden breaded cutlet with white rice, shredded cabbage with an orange dressing and a cup of brown sauce.">
+        <figcaption><b>Ton-Katsu</b> A breaded cutlet with rice, dressed cabbage and brown sauce.</figcaption>
+      </figure>
+      <figure class="f-pancake">
+        <img src="img/08.jpg" width="1152" height="980" loading="lazy" alt="Pancakes with powdered sugar, cut in half and fanned out in a white takeout box.">
+        <figcaption>Pancakes with powdered sugar</figcaption>
+      </figure>
+      <figure class="f-burger">
+        <img src="img/06.jpg" width="1536" height="978" loading="lazy" alt="A burger with two patties, lettuce, ketchup and mayonnaise on a toasted bun, with fries, on a paper plate and green tray.">
+        <figcaption>A two-patty burger with fries</figcaption>
+      </figure>
+      <figure class="f-sub">
+        <img src="img/07.jpg" width="1152" height="1235" loading="lazy" alt="A sub on a toasted roll, cut in half, filled with chopped meat, onions, green pepper and lettuce, with thick fries in a takeout box.">
+        <figcaption>A toasted sub with fries</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="said" aria-label="Customer reviews">
+    <div class="stripe"></div>
+    <div class="week">
+      <div class="room"><img src="img/05.jpg" width="712" height="690" loading="lazy" alt="The dining room: oak-edged booths with dusty red seats along the windows, yellow walls with green stripes and small flowers on the tables."></div>
+      <blockquote class="lead">
+        <p>I’m not going to lie. It was the most basic grilled cheese and broccoli soup. But it took me back to being a kid and my mom’s food. I loved it. 10/10</p>
+        <footer class="who"><b>Lauren Gwin</b>, 5 stars on <a href="https://www.google.com/maps/place/Sully+Cafe/@38.8896334,-77.4371331,17z/data=!4m6!3m5!1s0x89b6469d640b9e71:0xa4958818dc37738f!8m2!3d38.8896334!4d-77.4371331!16s%2Fg%2F126413ymy">Google</a>, “6 months ago” as of December 31, 2026</footer>
+      </blockquote>
+      <div class="more">
+        <blockquote>
+          <p>Delicious breakfast for a very good price. There were two customers inside who got their food and said “see you tomorrow.” If I lived closer to here, I would see them tomorrow as well. Great place and friendly people.</p>
+          <footer class="who"><b>Yamothap</b>, 5 stars on <a href="https://www.google.com/maps/place/Sully+Cafe/@38.8896334,-77.4371331,17z/data=!4m6!3m5!1s0x89b6469d640b9e71:0xa4958818dc37738f!8m2!3d38.8896334!4d-77.4371331!16s%2Fg%2F126413ymy">Google</a>, “3 months ago” as of December 31, 2026</footer>
+        </blockquote>
+        <blockquote>
+          <p>This place was awesome! Super friendly staff/owners, great food, and AMAZING pricing!!! They have a bit of a Japanese fusion and daily specials but mostly American diner food.</p>
+          <footer class="who"><b>E</b>, 5 stars on <a href="https://www.google.com/maps/place/Sully+Cafe/@38.8896334,-77.4371331,17z/data=!4m6!3m5!1s0x89b6469d640b9e71:0xa4958818dc37738f!8m2!3d38.8896334!4d-77.4371331!16s%2Fg%2F126413ymy">Google</a>, “3 weeks ago” as of December 31, 2026</footer>
+        </blockquote>
+        <blockquote>
+          <p>Great Small Family owned and operated. Love the breakfast options. This is my go to spot. I have been here like 10 times.</p>
+          <footer class="who"><b>Eric Sauer</b>, 5 stars on <a href="https://www.google.com/maps/place/Sully+Cafe/@38.8896334,-77.4371331,17z/data=!4m6!3m5!1s0x89b6469d640b9e71:0xa4958818dc37738f!8m2!3d38.8896334!4d-77.4371331!16s%2Fg%2F126413ymy">Google</a>, “2 months ago” as of December 31, 2026</footer>
+        </blockquote>
+        <blockquote>
+          <p>I highly recommend this place! The food was delicious. I ordered lunch to go, and the wait was only about five minutes. Everyone here is very kind and friendly. Everything was great!</p>
+          <footer class="who"><b>Mar Flores</b>, 5 stars on <a href="https://www.google.com/maps/place/Sully+Cafe/@38.8896334,-77.4371331,17z/data=!4m6!3m5!1s0x89b6469d640b9e71:0xa4958818dc37738f!8m2!3d38.8896334!4d-77.4371331!16s%2Fg%2F126413ymy">Google</a>, “7 months ago” as of December 31, 2026</footer>
+        </blockquote>
+      </div>
+      <p class="score">Rated 4.5 out of 5 from 191 reviews <a href="https://www.google.com/maps/place/Sully+Cafe/@38.8896334,-77.4371331,17z/data=!4m6!3m5!1s0x89b6469d640b9e71:0xa4958818dc37738f!8m2!3d38.8896334!4d-77.4371331!16s%2Fg%2F126413ymy">on Google</a>, as of December 31, 2026.</p>
+    </div>
+  </section>
+
+  <section class="visit">
+    <div class="week">
+      <div class="where">
+        <h2>Look for 14240 on the brick</h2>
+        <p class="addr">14240 Sullyfield Cir # B, Chantilly, VA 20151</p>
+        <div class="acts">
+          <a class="call" href="tel:+17039680010">Call (703) 968-0010</a>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=Sully%20Cafe%2C%2014240%20Sullyfield%20Cir%20%23%20B%2C%20Chantilly%2C%20VA%2020151">Get directions</a>
+        </div>
+        <dl class="facts">
+          <dt>Hours</dt><dd>Mon-Fri 6:00 AM-3:00 PM; Sat closed; Sun closed</dd>
+          <dt>Email</dt><dd><a href="mailto:sullycafe.va@gmail.com">sullycafe.va@gmail.com</a></dd>
+          <dt>Facebook</dt><dd><a href="https://www.facebook.com/SullyCafe/">Sully Cafe on Facebook</a></dd>
+          <dt>Service</dt><dd>Dine-in, takeout and delivery, as listed on Google</dd>
+          <dt>Parking</dt><dd>Free parking lot and free street parking</dd>
+          <dt>Access</dt><dd>Wheelchair accessible entrance, parking lot and restroom</dd>
+          <dt>Payment</dt><dd>Credit cards, debit cards and NFC mobile payments</dd>
+        </dl>
+      </div>
+      <div class="till"><img src="img/04.jpg" width="784" height="568" loading="lazy" alt="The green paneled service counter with a wood top, baskets and a cake stand of wrapped baked goods, and the register behind a clear screen."></div>
+    </div>
+  </section>
+</main>
+<footer class="credit">Photos from the cafe's Google Maps listing, some posted by the cafe and some by visitors.</footer>
+
+<script>
+document.querySelector('[data-preview-banner] button').addEventListener('click', function () {
+  this.parentElement.hidden = true;
+});
+</script>
+</body>
+</html>
