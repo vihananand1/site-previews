@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>John R Plumbing LLC, plumber serving Chantilly and nearby</title>
+<meta name="description" content="John R Plumbing LLC is a plumber serving Chantilly, Centreville, South Riding, Fairfax, Reston and nearby communities. Call (703) 232-0769 or email for an estimate.">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;700&amp;display=swap">
+<style>
+:root{
+  --wall:#e8eaea;   /* white textured wall behind the mixer */
+  --hot:#b3121f;    /* red lever */
+  --cold:#0a53ad;   /* blue lever */
+  --bronze:#2b1a12; /* valve body in shade */
+  --copper:#8a4526;
+  --t:12px; --cx:56px; --hx:84px; --col:168px; --pad:56px;
+  --font:Ubuntu,"Trebuchet MS",Verdana,sans-serif;
+}
+@media (max-width:1000px){:root{--t:8px;--cx:22px;--hx:40px;--col:88px;--pad:28px}}
+@media (max-width:600px){:root{--t:5px;--cx:10px;--hx:20px;--col:46px;--pad:18px}}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--wall);color:var(--bronze);font:400 1.0625rem/1.6 var(--font);-webkit-text-size-adjust:100%}
+img{display:block;width:100%;height:auto}
+h1,h2,p,figure,blockquote,dl,dd,ul{margin:0;padding:0}
+h1{font-weight:700;font-size:clamp(2.7rem,7.3vw,7.25rem);line-height:1;letter-spacing:-.035em}
+h2{font-weight:700;font-size:clamp(1.75rem,3.3vw,3rem);line-height:1.12;letter-spacing:-.02em;text-wrap:balance}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:3px}
+:focus-visible{outline:3px solid var(--bronze);outline-offset:4px;border-radius:4px}
+.note{font-size:.9375rem;line-height:1.5}
+.strip{display:flex;justify-content:center;flex-wrap:wrap;gap:0 1.25rem;padding:.4rem 1rem;font-size:.8125rem;background:#fff;text-align:center}
+.strip[hidden]{display:none}
+.strip button{font:inherit;color:inherit;background:none;border:0;padding:0 .25rem;text-decoration:underline;cursor:pointer}
+
+.top img{aspect-ratio:3/1;object-fit:cover;object-position:50% 60%}
+
+/* the cold and hot lines: painted on every block they pass */
+.lines{
+  padding:0 var(--pad) 0 var(--col);
+  background:
+    linear-gradient(var(--cold),var(--cold)) var(--cx) 0/var(--t) 100% no-repeat,
+    linear-gradient(var(--hot),var(--hot)) var(--hx) 0/var(--t) 100% no-repeat;
+}
+.tap{position:relative;padding:.5rem 0}
+.hero .tap,.contact .tap{margin-left:calc(var(--col)*-1);padding-left:var(--col)}
+.tap::before{content:"";position:absolute}
+.lever{position:relative;display:inline-block;padding:.85em 1.7em .85em 1.5em;border-radius:12px 99px 99px 12px;color:#fff;font-weight:700;font-size:1.125rem;line-height:1.2;text-decoration:none;transform-origin:0 50%;transition:transform .18s}
+.hot .lever{background:var(--hot)} .cold .lever{background:var(--cold)}
+.lever:hover{transform:rotate(-2deg)}
+@media (prefers-reduced-motion:reduce){.lever{transition:none}.lever:hover{transform:none}}
+
+.hero{padding-top:clamp(1.75rem,3.2vw,3rem);padding-bottom:clamp(3.5rem,7vw,7rem)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1.25rem 4rem;margin-top:1.75rem;align-items:center}
+.serves{font-size:clamp(1.125rem,1.7vw,1.5rem);line-height:1.45;max-width:30em}
+.facts p+p{margin-top:.9rem}
+.hero .tap::before{top:calc(50% - var(--t)/2);height:var(--t)}
+.hero .hot::before{left:var(--hx);width:calc(var(--col) - var(--hx));background:var(--hot)}
+.hero .cold::before{left:var(--cx);width:calc(var(--col) - var(--cx));background:var(--cold);z-index:1}
+.hero .cold::after{content:"";position:absolute;left:var(--hx);width:var(--t);top:calc(50% - var(--t));height:calc(var(--t)*2);background:var(--wall)}
+
+section.lines{padding-bottom:clamp(4rem,8vw,8rem)}
+.care{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:2rem 5rem;align-items:start}
+.care h2{margin-bottom:1.75rem}
+.care .say{margin-top:1.75rem}
+.care blockquote{margin-top:.35rem;font-size:clamp(1.125rem,1.5vw,1.3125rem);line-height:1.5;max-width:34em}
+.care .say:first-of-type{margin-top:0}
+.care .src{margin-top:1.75rem;max-width:36em}
+.heaters{display:grid;gap:1.75rem}
+.heaters .tank{width:56%}
+figcaption{margin-top:.6rem;font-size:.9375rem;line-height:1.45}
+
+.work h2{margin-bottom:1.75rem}
+.fix{display:grid;grid-template-columns:476fr 708fr;gap:2rem;align-items:start}
+.pair{display:grid;grid-template-columns:980fr 908fr;gap:2rem;margin-top:1.75rem;align-items:start}
+
+.rate{margin:.75rem 0 2.5rem;max-width:40em}
+.cols{display:grid;grid-template-columns:minmax(0,10fr) minmax(0,11fr);gap:0 4.5rem}
+.review{margin-bottom:2.75rem}
+.review p{max-width:38em}.review p+p{margin-top:.8rem}
+
+.list dl{display:grid;grid-template-columns:minmax(0,15rem) minmax(0,1fr);gap:1rem 2rem;max-width:56rem;margin-top:1.5rem}
+.list dt{font-weight:700}
+
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,42%);align-items:stretch}
+.contact .lines{padding-right:2rem;padding-bottom:1.5rem}
+.contact .tap{margin-left:0;padding-top:.75rem;padding-bottom:.75rem}
+.contact .lever{font-size:clamp(1.05rem,2.5vw,2.1rem);white-space:nowrap}
+.contact .tap::before{top:0;height:calc(50% + var(--t)/2);border:solid var(--c);border-width:0 0 var(--t) var(--t);border-bottom-left-radius:calc(var(--t)*2.5)}
+.contact .hot{background:linear-gradient(var(--cold),var(--cold)) var(--cx) 0/var(--t) 100% no-repeat}
+.contact .hot::before{--c:var(--hot);left:var(--hx);width:calc(var(--col) - var(--hx))}
+.contact .cold::before{--c:var(--cold);left:var(--cx);width:calc(var(--col) - var(--cx))}
+.contact .rest{padding:2rem 2rem 4rem var(--col)}
+.contact .pic img{height:100%;object-fit:cover;object-position:100% 50%}
+.hours{border-collapse:collapse;margin-bottom:1.75rem}
+.hours caption{text-align:left;font-weight:700;padding-bottom:.4rem}
+.hours th{font-weight:400;text-align:left;padding:.2rem 2.5rem .2rem 0}
+.hours td{padding:.2rem 0}
+.rest p+p{margin-top:.6rem}
+
+@media (max-width:820px){
+  .hero .in,.care,.cols{grid-template-columns:minmax(0,1fr)}
+  .top img{aspect-ratio:3/2;object-position:46% 50%}
+  .contact{grid-template-columns:minmax(0,1fr)}
+  .contact .pic{order:2}
+  .contact .pic img{height:auto}
+  .contact .lines,.contact .rest{padding-right:var(--pad)}
+  .contact .rest{padding-bottom:2.5rem}
+  .list dl{grid-template-columns:minmax(0,1fr);gap:.1rem}
+  .list dd{margin-bottom:1rem}
+}
+@media (max-width:600px){
+  .fix,.pair{grid-template-columns:minmax(0,1fr)}
+  .heaters .tank{width:100%}
+  .wide img{aspect-ratio:4/3;object-fit:cover}
+}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Plumber", "name": "John R Plumbing LLC", "telephone": "(703) 232-0769", "email": "johnrplumbing@gmail.com", "areaServed": ["Chantilly", "Centreville", "South Riding", "Fairfax", "Reston"], "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday"], "opens": "07:00", "closes": "19:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "07:00", "closes": "13:00"}], "sameAs": ["https://www.facebook.com/jrpllc"]}</script>
+</head>
+<body>
+<div class="strip" data-preview-banner><span>Preview prepared for John R Plumbing LLC. Not public or indexed.</span><button type="button">Dismiss</button></div>
+<main>
+<div class="top"><img src="img/04.jpg" width="1482" height="715" alt="New copper pipe with press fittings, a brass ball valve with a yellow lever and a chrome shutoff valve, beside older copper pipe and metal ductwork"></div>
+
+<div class="hero lines">
+  <h1>John R Plumbing LLC</h1>
+  <div class="in">
+    <div>
+      <div class="tap hot"><a class="lever" href="tel:+17032320769">Call (703) 232-0769</a></div>
+      <div class="tap cold"><a class="lever" href="mailto:johnrplumbing@gmail.com">Email for an estimate</a></div>
+    </div>
+    <div class="facts">
+      <p class="serves">A plumber serving Chantilly, Centreville, South Riding, Fairfax, Reston and nearby communities.</p>
+      <p id="today" hidden></p>
+      <p><a href="https://www.google.com/maps/place/John+R+Plumbing+LLC/data=!4m6!3m5!1s0x89b65352f8e3c669:0x37d8917f2c42f899!8m2!3d38.8553665!4d-77.358306!16s%2Fg%2F11f7r494rj">Rated 4.9 on Google</a> from 227 reviews, as of January 1, 2027.</p>
+    </div>
+  </div>
+</div>
+
+<section class="care lines">
+  <div>
+    <h2>Yearly plumbing and water heater maintenance</h2>
+    <div class="say"><blockquote cite="https://www.google.com/maps/place/John+R+Plumbing+LLC/data=!4m6!3m5!1s0x89b65352f8e3c669:0x37d8917f2c42f899!8m2!3d38.8553665!4d-77.358306!16s%2Fg%2F11f7r494rj">“John R Plumbing LLC offers scheduled annual plumbing and water heater maintenance visits in Chantilly, Centreville, South Riding, Fairfax, Reston and nearby communities.”</blockquote></div>
+    <div class="say"><p class="note">On what the visit covers</p><blockquote cite="https://www.google.com/maps/place/John+R+Plumbing+LLC/data=!4m6!3m5!1s0x89b65352f8e3c669:0x37d8917f2c42f899!8m2!3d38.8553665!4d-77.358306!16s%2Fg%2F11f7r494rj">“Accessible plumbing connections and leaks, water heater condition, water pressure/PRV, main shutoff valves, and outdoor hose bibs. Tank flushing, tankless descaling, winterization and repairs are discussed separately as needed.”</blockquote></div>
+    <div class="say"><p class="note">For new customers</p><blockquote cite="https://www.google.com/maps/place/John+R+Plumbing+LLC/data=!4m6!3m5!1s0x89b65352f8e3c669:0x37d8917f2c42f899!8m2!3d38.8553665!4d-77.358306!16s%2Fg%2F11f7r494rj">“We explain the inspection scope and pricing before scheduling additional work. Prefer to start with a question? Call us or text a photo of the issue to the phone number on this profile.”</blockquote></div>
+    <p class="note src">Quoted from the business’s post on its <a href="https://www.google.com/maps/place/John+R+Plumbing+LLC/data=!4m6!3m5!1s0x89b65352f8e3c669:0x37d8917f2c42f899!8m2!3d38.8553665!4d-77.358306!16s%2Fg%2F11f7r494rj">Google listing</a>, October 15, 2026. To send a photo, <a href="sms:+17032320769">text (703) 232-0769</a>.</p>
+  </div>
+  <div class="heaters">
+    <figure><img src="img/06.jpg" width="816" height="544" loading="lazy" alt="Copper pipes, a cream-colored drain pipe and a yellow gas line below a wall-mounted tankless water heater with its display reading 120"><figcaption>Pipework below a tankless water heater</figcaption></figure>
+    <figure class="tank"><img src="img/05.jpg" width="572" height="700" loading="lazy" alt="Top of a tank water heater in a basement with a white plastic vent pipe, copper pipe and a yellow gas line"><figcaption>Vent, water and gas lines at a tank water heater</figcaption></figure>
+  </div>
+</section>
+
+<section class="work lines">
+  <h2>Faucets and showers</h2>
+  <div class="fix">
+    <figure><img src="img/08.jpg" width="610" height="980" loading="lazy" alt="Outdoor shower with a matte black rain shower head, hand shower and lever valve inside a white panel enclosure"><figcaption>Outdoor shower with a rain head and hand shower</figcaption></figure>
+    <div>
+    <figure class="wide"><img src="img/07.jpg" width="1536" height="750" loading="lazy" alt="Brass-colored folding pot filler faucet on a wall of lantern-shaped mosaic tile above a black cooktop"><figcaption>Folding pot filler above a cooktop</figcaption></figure>
+    <div class="pair">
+    <figure><img src="img/01.jpg" width="490" height="500" loading="lazy" alt="Matte black faucet over a white rectangular vessel sink, below a black-framed arched mirror"><figcaption>Black faucet and white vessel sink</figcaption></figure>
+    <figure><img src="img/03.jpg" width="545" height="600" loading="lazy" alt="Walk-in shower with dark gray tile, a chrome hand shower, a wall niche and a grab bar"><figcaption>Chrome hand shower and valve in a walk-in shower</figcaption></figure>
+    </div>
+    </div>
+  </div>
+</section>
+
+<section class="lines">
+  <h2>Customer reviews on Google</h2>
+  <p class="rate">4.9 out of 5 from 227 reviews, as of January 1, 2027. <a href="https://www.google.com/maps/place/John+R+Plumbing+LLC/data=!4m6!3m5!1s0x89b65352f8e3c669:0x37d8917f2c42f899!8m2!3d38.8553665!4d-77.358306!16s%2Fg%2F11f7r494rj">Read them all on Google</a>.</p>
+  <div class="cols"><div><figure class="review"><blockquote cite="https://www.google.com/maps/place/John+R+Plumbing+LLC/data=!4m6!3m5!1s0x89b65352f8e3c669:0x37d8917f2c42f899!8m2!3d38.8553665!4d-77.358306!16s%2Fg%2F11f7r494rj"><p>Ever since I moved into my house, I’ve had an ongoing issue with my kitchen sink clogging almost every year, no matter how careful I was. Over the years, I hired three different plumbers to snake the drain, but each time, it was only a temporary fix, and the problem eventually returned.</p><p>John took the time to investigate and identify the root cause instead of simply offering another quick fix. It turned out that the drainage pipe had an insufficient slope, causing years of accumulated grease to build up and get trapped inside the pipe. He addressed the underlying problem and finally fixed what had been an ongoing headache for years!</p><p>He was professional, knowledgeable, and thorough. I was also impressed by how clean and tidy he left the work area after finishing the job.</p><p>I truly appreciate his honest approach and attention to detail. I highly recommend John to anyone looking for a reliable plumber who takes the time to find the problem and fix it right the first time!</p></blockquote>
+<figcaption><b>Heather Kim</b>, 5 stars. <a href="https://www.google.com/maps/place/John+R+Plumbing+LLC/data=!4m6!3m5!1s0x89b65352f8e3c669:0x37d8917f2c42f899!8m2!3d38.8553665!4d-77.358306!16s%2Fg%2F11f7r494rj">Google review</a>, shown as “2 weeks ago” on January&nbsp;1,&nbsp;2027</figcaption></figure><figure class="review"><blockquote cite="https://www.google.com/maps/place/John+R+Plumbing+LLC/data=!4m6!3m5!1s0x89b65352f8e3c669:0x37d8917f2c42f899!8m2!3d38.8553665!4d-77.358306!16s%2Fg%2F11f7r494rj"><p>John R Plumbing LLC did an outstanding job installing our brand-new electric hot water heater and replacing our outside water faucet. I was really impressed by their detailed communication regarding the job and scope of work. Both master plumber and master electrician were true professionals who worked together seamlessly. We felt like we were in good hands from first contact to completion, and I am thrilled with the end results and fair pricing. If you want an experienced company you can trust, I highly recommend them!</p></blockquote>
+<figcaption><b>Terri Bussjaeger</b>, 5 stars. <a href="https://www.google.com/maps/place/John+R+Plumbing+LLC/data=!4m6!3m5!1s0x89b65352f8e3c669:0x37d8917f2c42f899!8m2!3d38.8553665!4d-77.358306!16s%2Fg%2F11f7r494rj">Google review</a>, shown as “2 weeks ago” on January&nbsp;1,&nbsp;2027</figcaption></figure></div><div><figure class="review"><blockquote cite="https://www.google.com/maps/place/John+R+Plumbing+LLC/data=!4m6!3m5!1s0x89b65352f8e3c669:0x37d8917f2c42f899!8m2!3d38.8553665!4d-77.358306!16s%2Fg%2F11f7r494rj"><p>John came highly recommended by our realtor, and we’re so glad we went with him! He installed our sump pump quickly and efficiently, and we really appreciated his honesty, professionalism, and quality of work. It’s refreshing to find a plumber you can genuinely trust. We’ll definitely be reaching out to John for any future plumbing needs and wouldn’t hesitate to recommend him to others!</p></blockquote>
+<figcaption><b>J Kim</b>, 5 stars. <a href="https://www.google.com/maps/place/John+R+Plumbing+LLC/data=!4m6!3m5!1s0x89b65352f8e3c669:0x37d8917f2c42f899!8m2!3d38.8553665!4d-77.358306!16s%2Fg%2F11f7r494rj">Google review</a>, shown as “2 weeks ago” on January&nbsp;1,&nbsp;2027</figcaption></figure><figure class="review"><blockquote cite="https://www.google.com/maps/place/John+R+Plumbing+LLC/data=!4m6!3m5!1s0x89b65352f8e3c669:0x37d8917f2c42f899!8m2!3d38.8553665!4d-77.358306!16s%2Fg%2F11f7r494rj"><p>Top notch service from John R Plumbing LLC.  This is the 3rd time we have used in over a decade.  We appreciated his timeliness, quick communication and work results. He replaced all stop water valves on upstairs faucets, flushed the hot water tank, replaced the pressure-reducing valve and installed a separate main water shutoff valve. High quality work! High recommend!</p></blockquote>
+<figcaption><b>Catherine Martin</b>, 5 stars. <a href="https://www.google.com/maps/place/John+R+Plumbing+LLC/data=!4m6!3m5!1s0x89b65352f8e3c669:0x37d8917f2c42f899!8m2!3d38.8553665!4d-77.358306!16s%2Fg%2F11f7r494rj">Google review</a>, shown as “2 months ago” on January&nbsp;1,&nbsp;2027</figcaption></figure><figure class="review"><blockquote cite="https://www.google.com/maps/place/John+R+Plumbing+LLC/data=!4m6!3m5!1s0x89b65352f8e3c669:0x37d8917f2c42f899!8m2!3d38.8553665!4d-77.358306!16s%2Fg%2F11f7r494rj"><p>John R. Plumbing LLC helped me out with a garbage disposal installation and a drain repair at my place in Centreville. John showed up on time, got everything working the way it should, and made the whole process easy. I appreciated how straightforward he was and that the work was done right the first time. Happy to recommend him to anyone in the area.</p></blockquote>
+<figcaption><b>Eric Ramirez</b>, 5 stars. <a href="https://www.google.com/maps/place/John+R+Plumbing+LLC/data=!4m6!3m5!1s0x89b65352f8e3c669:0x37d8917f2c42f899!8m2!3d38.8553665!4d-77.358306!16s%2Fg%2F11f7r494rj">Google review</a>, shown as “Edited 4 months ago” on January&nbsp;1,&nbsp;2027</figcaption></figure><figure class="review"><blockquote cite="https://www.google.com/maps/place/John+R+Plumbing+LLC/data=!4m6!3m5!1s0x89b65352f8e3c669:0x37d8917f2c42f899!8m2!3d38.8553665!4d-77.358306!16s%2Fg%2F11f7r494rj"><p>John did a fantastic job replacing my hot water heater after my old one failed. He went above and beyond to squeeze me into the schedule on a Saturday afternoon/evening—just one day after calling. His pricing was the most competitive among all the quotes I received, and he and his team delivered top-notch work. Highly recommend!</p></blockquote>
+<figcaption><b>Bryan Spring</b>, 5 stars. <a href="https://www.google.com/maps/place/John+R+Plumbing+LLC/data=!4m6!3m5!1s0x89b65352f8e3c669:0x37d8917f2c42f899!8m2!3d38.8553665!4d-77.358306!16s%2Fg%2F11f7r494rj">Google review</a>, shown as “4 months ago” on January&nbsp;1,&nbsp;2027</figcaption></figure></div></div>
+</section>
+
+<section class="list lines">
+  <h2>From its Google listing and Facebook page</h2>
+  <dl>
+    <dt>Estimates</dt><dd>The Google listing states “online estimates”.</dd>
+    <dt>Payment</dt><dd>Credit cards and NFC mobile payments, per the Google listing.</dd>
+    <dt>Language</dt><dd>The Google listing states “language assistance”.</dd>
+    <dt>Identifies as</dt><dd>Asian-owned and women-owned, per the Google listing, which also states “LGBTQ+ friendly”.</dd>
+    <dt>On Facebook</dt><dd>“licensed and insured served in VA, MD, DC”, from the Intro on <a href="https://www.facebook.com/jrpllc">the business’s Facebook page</a>.</dd>
+  </dl>
+</section>
+
+<section class="contact" id="contact">
+  <div>
+    <div class="lines"><h2>Call or email for an estimate</h2></div>
+    <div class="tap hot"><a class="lever" href="tel:+17032320769" aria-label="Call (703) 232-0769">(703) 232-0769</a></div>
+    <div class="tap cold"><a class="lever" href="mailto:johnrplumbing@gmail.com" aria-label="Email johnrplumbing@gmail.com">johnrplumbing@gmail.com</a></div>
+    <div class="rest">
+      <table class="hours"><caption>Hours</caption><tbody>
+        <tr><th scope="row">Monday to Thursday</th><td>7 AM to 7 PM</td></tr>
+        <tr><th scope="row">Friday</th><td>Call to confirm</td></tr>
+        <tr><th scope="row">Saturday</th><td>7 AM to 1 PM</td></tr>
+        <tr><th scope="row">Sunday</th><td>Closed</td></tr>
+      </tbody></table>
+      <p>Serves Chantilly, Centreville, South Riding, Fairfax, Reston and nearby communities.</p>
+      <p><a href="https://www.facebook.com/jrpllc">Facebook</a> and <a href="https://www.google.com/maps/place/John+R+Plumbing+LLC/data=!4m6!3m5!1s0x89b65352f8e3c669:0x37d8917f2c42f899!8m2!3d38.8553665!4d-77.358306!16s%2Fg%2F11f7r494rj">Google listing</a></p>
+      <p class="note">Photos posted by the business on its Google listing.</p>
+    </div>
+  </div>
+  <div class="pic"><img src="img/02.jpg" width="1000" height="1130" loading="lazy" alt="Hot and cold water mixing unit with a red lever valve, a blue lever valve and a round temperature gauge between two copper pipes"></div>
+</section>
+</main>
+<script>
+document.querySelector('[data-preview-banner] button').addEventListener('click',function(){this.parentNode.hidden=true});
+(function(){
+  var d=new Intl.DateTimeFormat('en-US',{weekday:'long',timeZone:'America/New_York'}).format(new Date()),
+      h={Friday:'call to confirm hours',Saturday:'7 AM to 1 PM',Sunday:'closed'}[d]||'7 AM to 7 PM',
+      p=document.getElementById('today');
+  p.textContent='Today, '+d+': '+h+'.';p.hidden=false;
+})();
+</script>
+</body>
+</html>
